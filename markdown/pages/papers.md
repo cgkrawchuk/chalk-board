@@ -3,6 +3,10 @@ use pagination
 
 ---
 
+## [Predicting Bivariate Bicycle Code Performance](https://arxiv.org/abs/2612.26797v1)
+
+Colin Krawchuk, Tiffany Duneau, 2026.
+
 ## [Decoded Quantum Interferometry Beyond Hamming: Rank-Metric and Translation Association Schemes](https://arxiv.org/html/2606.04843v1)
 
 A. Krajenbrink, C. Krawchuk, A. Rosmanis, M. Rosenkranz, 2026.
@@ -10,6 +14,12 @@ A. Krajenbrink, C. Krawchuk, A. Rosmanis, M. Rosenkranz, 2026.
 ## [Compositional Quantum Heuristics for Max-Clique Detection](https://iopscience.iop.org/article/10.1088/2058-9565/aeaf7b)
 
 T. Duneau, C. Krawchuk, A. Pearson, 2026.
+
+## [Laplacian Moment Features for Graph Neural Networks with Applications to Telecommunications Fraud Detection](https://arxiv.org/abs/2612.12686)
+
+Satoshi Kanno, Hiroki Goto, Yoshi-aki Shimada, Adam Connolly, Ahmed Bhayat, Cahit Kargı, Colin Krawchuk et al., 2026.
+
+---
 
 ## [Bounds on Decorated Sweep Covers in Tree Posets](https://arxiv.org/abs/2604.03165)
 
@@ -19,8 +29,6 @@ B. A. Wilson, C. Krawchuk, 2026.
 
 A. Connolly, A. Bhayat, C. Kargı, C. Krawchuk et al., 2026.
 
----
-
 ## [Efficient Generation of Parameterised Quantum Circuits from Large Texts](https://arxiv.org/abs/2505.13208)
 
 C. Krawchuk, N. Khatri, N. J. Ortega, D. Kartsaklis, 2025.
@@ -29,6 +37,8 @@ C. Krawchuk, N. Khatri, N. J. Ortega, D. Kartsaklis, 2025.
 
 C. Krawchuk, 2024.
 
+---
+
 ## [A gluing operation for dimer quivers](https://arxiv.org/abs/2402.02784)
 
 K. Baur, C. Krawchuk, 2024.
@@ -36,8 +46,6 @@ K. Baur, C. Krawchuk, 2024.
 ## [Techniques for Constructing Cluster Structures on Varieties](https://ems.press/journals/owr/articles/14298002)
 
 C. Krawchuk, 2023.
-
----
 
 ## [Cyclic Complexity of Some Infinite Words and Generalizations](https://math.colgate.edu/~integers/vol18a.html)
 
