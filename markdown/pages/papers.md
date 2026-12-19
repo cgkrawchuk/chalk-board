@@ -5,7 +5,7 @@ use pagination
 
 ## [Predicting Bivariate Bicycle Code Performance](https://arxiv.org/abs/2612.26797v1)
 
-Colin Krawchuk, Tiffany Duneau, 2026.
+C. Krawchuk, T. Duneau, 2026.
 
 ## [Decoded Quantum Interferometry Beyond Hamming: Rank-Metric and Translation Association Schemes](https://arxiv.org/html/2606.04843v1)
 
@@ -17,7 +17,7 @@ T. Duneau, C. Krawchuk, A. Pearson, 2026.
 
 ## [Laplacian Moment Features for Graph Neural Networks with Applications to Telecommunications Fraud Detection](https://arxiv.org/abs/2612.12686)
 
-Satoshi Kanno, Hiroki Goto, Yoshi-aki Shimada, Adam Connolly, Ahmed Bhayat, Cahit Kargı, Colin Krawchuk et al., 2026.
+S. Kanno, H. Goto, Y. Shimada, A. Connolly, A. Bhayat, C. Kargı, C. Krawchuk et al., 2026.
 
 ---
 
