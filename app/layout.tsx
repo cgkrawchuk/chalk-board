@@ -4,8 +4,8 @@ import React from "react"
 
 
 export const metadata: Metadata = {
-  title: "Blackboard CV",
-  description: "A work in progress",
+  title: "Colin Krawchuk | Mathematics and Quantum Computing",
+  description: "Research and publications by Colin Krawchuk, mathematician and quantum computing researcher.",
 }
 
 export default function RootLayout({children}: Readonly<{children: React.ReactNode}>) {
